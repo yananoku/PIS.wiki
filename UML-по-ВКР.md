@@ -5,6 +5,8 @@
 Объект исследования – деятельность предприятия общественного питания.
 
 Предмет исследования – информационная система для автоматизации деятельности предприятия общественного питания.
+
+
 # 1. Диаграмма вариантов использования (UseCase Diagram)
 
 Диаграмма вариантов использования (UseCase) – это графическое изображение возможных взаимодействий пользователя с системой. Диаграмма вариантов использования показывает различные варианты использования и различные типы пользователей, которые есть в системе, и часто будет сопровождаться другими диаграмм.
@@ -72,3 +74,27 @@
 * Продолжительность прецедента: 5 минут
 
 
+# 2. Диаграммы классов (Class Diagram)
+
+Диаграмма классов (Class Diagram) - диаграмма, предназначенная для представления модели статической структуры программной системы в терминологии классов объектно-ориентированного программирования.
+
+## ER-диаграмма потоков:
+
+![XPBDIiD058NtynH3ztq35xK-XEkO11kQD399SQ62FrOKeGKtkX0Akd2RsjPEMpE-mfatya0wKBJLHI3ttc--76wcaUMUohj9BB9sr3dob9T8F_QoJ9w8fkUt3rNQxGHxQPmgkT-Ayb3iAfKULurcJ48qKnM4Qhrp9Z24iPSmM43BdTDwNUB1zbXFxC3UGME-6Rd_7th5bpr7WNSiYVKT](https://user-images.githubusercontent.com/91951400/205912267-16edb5b2-bf30-45a5-a863-404a56f57997.png)
+
+## ER-диаграмма ролей:
+
+![bPBFIiD04CRl-nHBxtq33xK-XEUOB3OqoSfkYWSLqjO_XmgzYeZQDuX_LgCsxIjyyqPEcWP4YoA1WM--typaW-tOr3Ff88w4xOV9WMUyMFgHPwqy4btFx-yRFKY27Hrf8tTxOQh4jZ7wi6vq8oP4Lvj0cQ-T4u5xBF11btBhkDsMc6518yfeZ6UKAF2EuXlImXLA6gwfEHoh4Kqa7fbw](https://user-images.githubusercontent.com/91951400/205912422-09d65aa2-0c32-4d9a-bb1f-e746ee782ba2.png)
+
+## ER-диаграмма модулей:
+
+![TL7DIiGm4BxdAKBlUt1xzR3MX_0ScsXBcqOcMOLLGLJm8dZq8dhnAdH1KQhkCqpUo9Wnq4MM49Blvvl9a9br0jnSjymsTNSaG6XUji9QVieAKJQ7OEQTt3Mj0RvNrKwn7G1pGaJH1WSh34W5O-QSKGbj91UMP_Y0AtprL_ZfRxC_xS20tYBr1GT_WJr-XzNxE-wlSHM8B-p7vkc_KZnS](https://user-images.githubusercontent.com/91951400/205912557-414aaf63-85ea-411d-a8f8-c0f38acc9d32.png)
+
+
+# 3. Диаграмма последовательности (Sequence Diagram)
+
+Диаграмма последовательности (Sequence Diagram) — диаграмма, предназначенная для представления взаимодействия между элементами модели программной системы в терминологии линий жизни и сообщений между ними.
+
+Диаграмма последовательности для процесса оформления заказов:
+
+![bP8zJiD048LxdsAKdWjGe2XAdrnXILR20jlHUaqT0m4aAYeQ50eki20SJ7xMLvYz4M-N7ni92WeNC_lcc_T6xkTQA5qa9r5-7ASpeKH2IPPcaoEL9PAqAcGa9ZfJrEDxhdY7xuLNNBbvZqHEHIvLX34TJ-API3La3xmCJ-DHD1LQ78fSedlBXb_P4AODA3jtunP1DXX67a9x1vZO9xxp](https://user-images.githubusercontent.com/91951400/205913082-b2926ca0-fecc-4405-bbb8-5821b8e39649.png)
